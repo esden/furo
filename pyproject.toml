@@ -16,7 +16,7 @@ requires-python = ">=3.9"
 dependencies = [
   "beautifulsoup4",
   "sphinx >= 7.0,<10.0",
-  "sphinx-basic-ng >= 1.0.0.beta2",
+  "sphinx-basic-ng",
   "pygments >= 2.7",
   "accessible-pygments >= 0.0.5",
 ]
@@ -42,6 +42,9 @@ classifiers = [
   "Topic :: Documentation",
   "Topic :: Software Development :: Documentation",
 ]
+
+[tool.uv.sources]
+sphinx-basic-ng = { git = "https://github.com/esden/sphinx-basic-ng.git", rev = "add-codeberg" }
 
 [project.entry-points]
 "sphinx.html_themes" = { furo = "furo" }
