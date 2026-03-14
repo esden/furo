@@ -12,7 +12,7 @@ description = "A clean customisable Sphinx documentation theme."
 dynamic = ["version"]
 readme = "README.md"
 
-requires-python = ">=3.8"
+requires-python = ">=3.9"
 dependencies = [
   "beautifulsoup4",
   "sphinx >= 7.0,<10.0",
